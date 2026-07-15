@@ -1,0 +1,10 @@
+{
+  "contacts": {
+    "member-0042": {
+      "full_name": "Max Mustermann",
+      "display_name": "Max Mustermann",
+      "email": "max.mustermann@example.org",
+      "salutation": "Herr Mustermann"
+    }
+  }
+}

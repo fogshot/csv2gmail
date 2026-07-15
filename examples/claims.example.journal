@@ -1,0 +1,10 @@
+; A receivable is positive while a member still owes money.
+; Use stable contact IDs, not member names, in account names.
+
+2026-01-01 * Mitgliedsbeitrag 2026 – Max Mustermann
+    assets:forderungen:mitgliedsbeitraege:member-0042    €120,00
+    revenues:ideell:beitraege                            €-120,00
+
+2026-02-10 * Zahlung Mitgliedsbeitrag – Max Mustermann
+    assets:bank:giro                                     €80,00
+    assets:forderungen:mitgliedsbeitraege:member-0042   €-80,00

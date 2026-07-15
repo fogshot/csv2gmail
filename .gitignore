@@ -1,0 +1,11 @@
+# Google OAuth secrets and cached credentials
+credentials.json
+token.json
+
+# Operational reminder history (contains personal data)
+reminder-state.jsonl
+
+# Python artifacts
+__pycache__/
+.pytest_cache/
+*.py[cod]

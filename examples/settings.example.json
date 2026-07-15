@@ -1,0 +1,39 @@
+{
+  "sender": "Kassenwart <kassenwart@example.org>",
+  "reminder_threshold": "5.00",
+  "signature": "Corpshausverein Beispiel e.V.\nDer Kassenwart",
+  "payment": {
+    "account_holder": "Corpshausverein Beispiel e.V.",
+    "iban": "DE00 0000 0000 0000 0000 00",
+    "bic": "GENODEF1XXX",
+    "payment_reference": "Mitgliedsbeitrag {member_id}"
+  },
+  "policy": {
+    "levels": [
+      {
+        "level": 1,
+        "minimum_overdue_days": 14,
+        "cooldown_days": 0,
+        "template": "reminder-1.md",
+        "subject": "Erinnerung: offener Mitgliedsbeitrag",
+        "automatic": true
+      },
+      {
+        "level": 2,
+        "minimum_overdue_days": 14,
+        "cooldown_days": 30,
+        "template": "reminder-2.md",
+        "subject": "Zweite Erinnerung: offener Mitgliedsbeitrag",
+        "automatic": true
+      },
+      {
+        "level": 3,
+        "minimum_overdue_days": 14,
+        "cooldown_days": 30,
+        "template": "reminder-3.md",
+        "subject": "Letzte Erinnerung: offener Mitgliedsbeitrag",
+        "automatic": false
+      }
+    ]
+  }
+}
